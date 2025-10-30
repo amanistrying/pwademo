@@ -1,0 +1,121 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Status Indicator */
+.status-indicator {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  z-index: 1000;
+}
+.status-online {
+  background-color: #a5d6a7; /* Light Green */
+  color: #1b5e20;
+}
+.status-offline {
+  background-color: #ef9a9a; /* Light Red */
+  color: #b71c1c;
+}
+
+.sync-message {
+  text-align: center;
+  padding: 10px;
+  background-color: #fffde7;
+  color: #f57f17;
+  border: 1px solid #fbc02d;
+  border-radius: 4px;
+  margin-top: 60px; /* Below fixed header */
+}
+
+/* Student List */
+.student-list {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+.student-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.student-card h3 {
+  margin-top: 0;
+}
+.student-card button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.student-card button:hover {
+  background-color: #0056b3;
+}
+
+/* Edit Form */
+.edit-form {
+  margin-top: 60px; /* Below fixed header */
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.form-group {
+  margin-bottom: 15px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box; /* Important */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.form-actions {
+  margin-top: 20px;
+}
+.form-actions button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.form-actions .btn-submit {
+  background-color: #28a745;
+  color: white;
+  margin-right: 10px;
+}
+.form-actions .btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+h1 {
+  margin-top: 40px; /* Pushes the main title down */
+}
